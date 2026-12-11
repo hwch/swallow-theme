@@ -1,0 +1,109 @@
+{
+  "name": "Swallow",
+  "author": "Dragon",
+  "dark": true,
+  "colors": {
+    "bgPrimary": "#2C2525",
+    "bgSecondary": "#211C1C",
+    "bgElevated": "#403838",
+    "bgSelection": "#463E3E",
+    "fgPrimary": "#FFF1F3",
+    "fgSecondary": "#948A8B",
+    "fgMuted": "#72696A",
+    "border": "#403838",
+    "accentYellow": "#F9CC6C",
+    "accentPink": "#FD6883",
+    "accentGreen": "#ADDA78",
+    "dragonGreen": "#81EE90",
+    "deepCharcoalGray": "#2D2D2D"
+  },
+  "editorScheme": "/theme/monokai_pro.xml",
+  "ui": {
+    "*": {
+      "background": "bgSecondary",
+      "foreground": "fgPrimary",
+      "infoForeground": "fgSecondary",
+      "selectionBackground": "bgSelection",
+      "selectionForeground": "fgPrimary",
+      "selectionInactiveBackground": "bgElevated",
+      "borderColor": "border",
+      "separatorColor": "border",
+      "disabledForeground": "fgMuted"
+    },
+    "EditorTabs": {
+      "background": "#151212",
+      "borderColor": "#2E2828",
+      "hoverBackground": "#1E1A1A",
+      "underlinedTabBackground": "#332C2C",
+      "underlinedTabForeground": "#F2ECEC",
+      "underlineColor": "#D17A62",
+      "underlineHeight": 5,
+      "inactiveUnderlinedTabBackground": "#1C1818",
+      "inactiveUnderlinedTabForeground": "#B5ACAC",
+      "inactiveColoredFileBackground": "#151212"
+    },
+    "TabbedPane": {
+      "foreground": "#948B8B",
+      "disabledForeground": "#575050",
+      "contentAreaColor": "#2E2828"
+    },
+    "FileColor": {
+      "Added": "#ADDA78",
+      "Modified": "#D17A62",
+      "Unknown": "#D95826",
+      "Conflict": "#E54B4B",
+      "Ignored": "#58778A",
+      "Deleted": "#786E6E"
+    },
+    "ToolWindow": {
+      "background": "bgSecondary",
+      "Header.background": "bgSecondary",
+      "Header.inactiveBackground": "bgSecondary",
+      "Button.hoverBackground": "bgElevated",
+      "Button.selectedBackground": "bgSelection"
+    },
+    "MainToolbar": {
+      "background": "bgSecondary",
+      "Dropdown": {
+        "transparentHoverBackground": "bgElevated",
+        "pressedBackground": "bgSelection"
+      },
+      "Icon": {
+        "background": "bgElevated",
+        "pressedBackground": "bgSelection"
+      }
+    },
+    "StatusBar": {
+      "background": "bgSecondary",
+      "borderColor": "border"
+    },
+    "Popup": {
+      "background": "bgPrimary",
+      "Header.activeBackground": "bgElevated",
+      "Header.inactiveBackground": "bgSecondary",
+      "borderColor": "border"
+    },
+    "List": {
+      "background": "bgPrimary",
+      "selectionBackground": "accentPink",
+      "selectionInactiveBackground": "bgElevated",
+      "hoverBackground": "bgElevated"
+    },
+    "CompletionPopup": {
+      "selectionBackground": "bgSelection",
+      "matchForeground": "accentYellow"
+    },
+    "Tree": {
+      "background": "bgSecondary",
+      "selectionBackground": "bgSelection",
+      "hoverBackground": "bgElevated"
+    },
+    "Button": {
+      "default.startBackground": "accentYellow",
+      "default.endBackground": "accentYellow",
+      "default.foreground": "bgSecondary",
+      "startBackground": "bgElevated",
+      "endBackground": "bgElevated"
+    }
+  }
+}
